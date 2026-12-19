@@ -1,0 +1,48 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《醫略抄》（丹波雅忠，千葉大學附屬圖書館亥鼻分館，國書 300054992） / Iryakushō — A Japanese Medical Compendium in Classical Chinese (1796)",
+  "doi": "10.5281/zenodo.25432432",
+  "version": "0.1.0",
+  "date-released": "2026-12-20",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "江戶時代",
+    "Edo period",
+    "漢方醫學",
+    "Kampo medicine",
+    "兒科史",
+    "History of pediatrics",
+    "產科史",
+    "History of obstetrics",
+    "醫學典籍",
+    "Medical classics",
+    "丹波雅忠",
+    "Tamba no Masatada",
+    "丹波元簡",
+    "Tamba Motoyasu",
+    "古籍校勘",
+    "Textual criticism",
+    "漢文訓讀",
+    "Kanbun kundoku",
+    "片假名",
+    "Katakana",
+    "出版史",
+    "History of publishing",
+    "數位人文",
+    "Digital humanities"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300054992-iryakusho",
+  "license": "CC-BY-4.0"
+}

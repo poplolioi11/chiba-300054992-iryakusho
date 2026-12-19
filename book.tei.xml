@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《醫略抄》（丹波雅忠，千葉大學附屬圖書館亥鼻分館，國書 300054992） / Iryakushō — A Japanese Medical Compendium in Classical Chinese (1796)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25432432</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「醫略抄」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300054992">74395</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗為暫讀，008 的 □ 是原刻空框，030–033 為符形占位，其他 □ 為未辨，〔 〕內為小字或旁訓，｜分隔雙行。閱讀本保留可辨句讀，不補現代標點。書眉、藏印及朱筆見幅註。 ab represents a contents entry or vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>醫略抄</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/2"/>
+<ab xml:id="c003L01" type="label" n="L01">刊醫略抄序</ab>
+<ab xml:id="c003L02" type="column" n="L02">古經方如葛僊翁孫眞人諸名醫</ab>
+<ab xml:id="c003L03" type="column" n="L03">之所撰也、而以本草仲景書律之</ab>
+<ab xml:id="c003L04" type="column" n="L04">則、似有不合繩墨者、時以方士禁</ab>
+<ab xml:id="c003L05" type="column" n="L05">呪之術涉近怪者、雜出其間、又有</ab>
+<ab xml:id="c003L06" type="column" n="L06">僻藥而不易辨者、或有凡品而不</ab>
+<ab xml:id="c003L07" type="column" n="L07">堪服者、是以可用于今者、若甚尠</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">矣、豈立方之指、深奧幽微、非淺庸</ab>
+<ab xml:id="c004R02" type="column" n="R02">所能測耶、抑時世之變、方域之殊、</ab>
+<ab xml:id="c004R03" type="column" n="R03">情性之差、使然邪、然臨病對證而</ab>
+<ab xml:id="c004R04" type="column" n="R04">施之、則効應如神、其出於意慮之</ab>
+<ab xml:id="c004R05" type="column" n="R05">表者、不暇枚舉、乃與後世諸家執</ab>
+<ab xml:id="c004R06" type="column" n="R06">泥引經報使之說、而所製迥別、是</ab>
+<ab xml:id="c004R07" type="column" n="R07">古經方所以不可廢于今也、醫略</ab>
+<ab xml:id="c004L01" type="column" n="L01">抄者、我家主税公、摘錄單行徑易</ab>
+<ab xml:id="c004L02" type="column" n="L02">之方、以備卒病暴疾之檢用、分門</ab>
+<ab xml:id="c004L03" type="column" n="L03">五十、集方二百卅有二、所援引晉</ab>
+<ab xml:id="c004L04" type="column" n="L04">唐經方凡卅四家、雖卷頁無多輯</ab>
+<ab xml:id="c004L05" type="column" n="L05">蒐極廣、間有千金外臺所未載、後</ab>
+<ab xml:id="c004L06" type="column" n="L06">世方書所罕覩、其可盡用于今與</ab>
+<ab xml:id="c004L07" type="column" n="L07">否、姑置而弗論也、</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">本朝經方舊籍之存者、僅〻不過</ab>
+<ab xml:id="c005R02" type="column" n="R02">數家、寧容不珍而寶諸、茲歳春、簡</ab>
+<ab xml:id="c005R03" type="column" n="R03">偶得是書喜劇、唯輾轉謄錄、訛舛</ab>
+<ab xml:id="c005R04" type="column" n="R04">頗多、因不揣譾陋、略爲之校訂、亟</ab>
+<ab xml:id="c005R05" type="column" n="R05">鋟諸梓、用廣傳佈、史載、公在承曆</ab>
+<ab xml:id="c005R06" type="column" n="R06">寬治之間、名聲大振、而有日李扁</ab>
+<ab xml:id="c005R07" type="column" n="R07">鵲之稱、則其術之神可想也、則斯</ab>
+<ab xml:id="c005L01" type="column" n="L01">書所收、必是親驗屢効者、奇方靈</ab>
+<ab xml:id="c005L02" type="column" n="L02">劑、蓋亦不尠也、簡將與同仁試焉、</ab>
+<ab xml:id="c005L03" type="column" n="L03">寬政七年五月望日</ab>
+<ab xml:id="c005L04" type="column" n="L04">丹波元簡謹書</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/5"/>
+<ab xml:id="c006L01" type="label" n="L01">國史丹波雅忠傳</ab>
+<ab xml:id="c006L02" type="column" n="L02">丹波雅忠、阿智使主裔也、世居丹波、曾祖康頼、賜姓</ab>
+<ab xml:id="c006L03" type="column" n="L03">丹波、宿禰以醫術著、任右衛門佐兼針醫博士、永觀</ab>
+<ab xml:id="c006L04" type="column" n="L04">中著醫心方三十卷上之、祖重雅<hi rend="small">雅一｜作明</hi>爲典藥頭侍</ab>
+<ab xml:id="c006L05" type="column" n="L05">醫兼丹波權守、父忠明亦爲典藥頭侍醫兼丹波介、</ab>
+<ab xml:id="c006L06" type="column" n="L06">敕改姓宿禰賜朝臣、<hi rend="small">系｜圖</hi>雅忠繼父祖業、蚤有聲譽、爲</ab>
+<ab xml:id="c006L07" type="column" n="L07">醫學、得業生、長元七年奉課試、<hi rend="small">左經｜記</hi>既而爲典藥頭</ab>
+<ab xml:id="c006L08" type="column" n="L08">補右衛門佐、<hi rend="small">系｜圖</hi>永承中兼丹波介秩滿、還京師時、</ab>
+<ab xml:id="c006L09" type="column" n="L09">帝違豫雅忠進藥有效、褒授從四位下、<hi rend="small">扶桑略記｜百鍊抄</hi>任施</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">藥院使被聽禁色雜袍昇　殿上、又轉主税頭、<hi rend="small">系｜圖</hi>再</ab>
+<ab xml:id="c007R02" type="column" n="R02">爲丹波介遷權守、<hi rend="small">除目大｜成抄</hi>承曆中、高麗王妃疾、王附</ab>
+<ab xml:id="c007R03" type="column" n="R03">商舶牒太宰府、以厚幣求雅忠、</ab>
+<ab xml:id="c007R04" type="column" n="R04">朝廷不許、令太宰府報牒、有扁鵲何入雞林之云語、</ab>
+<ab xml:id="c007R05" type="column" n="R05"><hi rend="small">續文粹朝野｜群載十訓抄</hi>自是世稱、雅忠爲日本扁鵲、寬治二年</ab>
+<ab xml:id="c007R06" type="column" n="R06">卒、年六十八、<hi rend="small">歷代皇｜紀系圖</hi>初</ab>
+<ab xml:id="c007R07" type="column" n="R07">後朱雀帝患瘡、典藥頭和氣相成診曰、膿水止而愈、雅</ab>
+<ab xml:id="c007R08" type="column" n="R08">忠時尚弱冠、退謂人曰、恐不可爲果崩、雅忠嘗夢有</ab>
+<ab xml:id="c007R09" type="column" n="R09">童子告曰、汝曾祖康頼、懇誠禱我、我爲護方書久矣、</ab>
+<ab xml:id="c007L01" type="column" n="L01">今將有災厄、汝戒之、雅忠驚寤而爲之備、未幾有火</ab>
+<ab xml:id="c007L02" type="column" n="L02">災、方書遂免焚、<hi rend="small">續古｜事談</hi>子忠康重康忠康、亦爲典藥頭</ab>
+<ab xml:id="c007L03" type="column" n="L03">兼穀倉院別當重康圖書頭施藥院使爲侍醫、子孫</ab>
+<ab xml:id="c007L04" type="column" n="L04">世以醫而仕、<hi rend="small">系｜圖</hi></ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/7"/>
+<ab xml:id="c008L01" type="label" n="L01">醫略抄</ab>
+<ab xml:id="c008L02" type="column" n="L02">夫病源之候、其流不一、療治之方、其趣旁勹<hi rend="small">簡案此｜字偏旁</hi></ab>
+<ab xml:id="c008L03" type="column" n="L03"><hi rend="small">蠹殘難辨不敢妄｜補塡姑仍其舊</hi>諸家傳論、先賢撰集、漢家本朝斯</ab>
+<ab xml:id="c008L04" type="column" n="L04">彙蓋多、或卷軸既繁、有煩披閱、或部帙相混難支、厄</ab>
+<ab xml:id="c008L05" type="column" n="L05">急仍爲遭卒爾之疾類、聊抽諸方之簡要、<g type="printed-frame">□</g><g type="printed-frame">□</g><g type="printed-frame">□</g><g type="printed-frame">□</g></ab>
+<ab xml:id="c008L06" type="column" n="L06"><g type="printed-frame">□</g><g type="printed-frame">□</g><g type="printed-frame">□</g><g type="printed-frame">□</g>抄不敢顧時俗之嘲、只爲省暗質之惑也、</ab>
+<ab xml:id="c008L07" type="column" n="L07">于時永保辛酉之年、三月七日、侍醫丹波雅忠撰之、</ab>
+<ab xml:id="c008L08" type="column" n="L08"><hi rend="small">簡案、據歷代皇紀系圖所載、公以寬治二年卒、年六｜十八歳、乃知此書六十二歳之時所撰、溯、今寬政丙</hi></ab>
+<ab xml:id="c008L09" type="column" n="L09"><hi rend="small">辰、積七百七｜十有六年矣、</hi></ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/8"/>
+<ab xml:id="c009R01" type="label" n="R01">治癰疽方第一　治丁創方第二</ab>
+<ab xml:id="c009R02" type="column" n="R02">治中風口噤方第三　治中風口喎方第四</ab>
+<ab xml:id="c009R03" type="column" n="R03">治中風舌強方第五　治中風卒失音方第六</ab>
+<ab xml:id="c009R04" type="column" n="R04">治中風言語錯亂第七　治目入芒草沙石不出方第八</ab>
+<ab xml:id="c009R05" type="column" n="R05">治卒鼻衂方第九　治百虫入耳方第十</ab>
+<ab xml:id="c009R06" type="column" n="R06">治食諸菓中毒方第十一　治食諸菜中毒方第十二</ab>
+<ab xml:id="c009R07" type="column" n="R07">治食諸魚中毒方第十三　治食諸鳥中毒方第十四</ab>
+<ab xml:id="c009R08" type="column" n="R08">治食諸宍中毒方第十五　治食諸菌<hi rend="small">タケ</hi>中毒方第十六</ab>
+<ab xml:id="c009R09" type="column" n="R09">治食蜀椒<hi rend="small">フミハシカミ</hi>毒方第十七　治食噎<hi rend="small">ムセル</hi>不下方第十八</ab>
+<ab xml:id="c009L01" type="label" n="L01">治食諸魚骨哽方第十九　治食諸宍骨哽方第廿</ab>
+<ab xml:id="c009L02" type="column" n="L02">治諸雜哽<hi rend="small">ムセル</hi>方第廿一　治誤吞水蛭方第廿二</ab>
+<ab xml:id="c009L03" type="column" n="L03">治飲酒大醉欲死方第廿三　治金創血不止方第廿四</ab>
+<ab xml:id="c009L04" type="column" n="L04">治毒箭所傷方第廿五　治鐵箭鏑<hi rend="small">ヒキ</hi>錐<hi rend="small">キリ</hi>刀醫針不出方第廿六</ab>
+<ab xml:id="c009L05" type="column" n="L05">治竹木壯<hi rend="small">カ</hi>刺在宍中不出方第廿七　治湯火燒灼<hi rend="small">タヽレル</hi>方第廿八</ab>
+<ab xml:id="c009L06" type="column" n="L06">治從車馬并高所落方第廿九　治犬嚙<hi rend="small">クフ</hi>人方第卅</ab>
+<ab xml:id="c009L07" type="column" n="L07">治馬咋<hi rend="small">クヒ</hi>蹋<hi rend="small">フム</hi>人方第卅一　治衆蛇螫<hi rend="small">サス</hi>人方第卅二</ab>
+<ab xml:id="c009L08" type="column" n="L08">治卒心腹俱痛欲死方第卅三　治卒霍亂方第卅四</ab>
+<ab xml:id="c009L09" type="column" n="L09">治任身胎墮血不止方第卅五　治令易產方第卅六</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">治產難方第卅七　治逆生方第卅八</ab>
+<ab xml:id="c010R02" type="column" n="R02">治橫生方第卅九　治子死腹中方第卌</ab>
+<ab xml:id="c010R03" type="column" n="R03">治胞衣不出方第卌一　治小兒斷齊方第卌二</ab>
+<ab xml:id="c010R04" type="column" n="R04">小兒乳付次第卌三　治小兒丹瘡方第卌四</ab>
+<ab xml:id="c010R05" type="column" n="R05">治小兒霍亂方第卌五　治小兒月蝕瘡方第卌六</ab>
+<ab xml:id="c010R06" type="column" n="R06">治小兒食菓芥<hi rend="small">アク</hi>哽<hi rend="small">ムセル</hi>方第卌七　治小兒誤吞針方第卌八</ab>
+<ab xml:id="c010R07" type="column" n="R07">治小兒食魚骨哽方第卌九　治小兒飲梅李輩哽方第五十</ab>
+<ab xml:id="c010R08" type="column" n="R08">治落水死方五十一　治鼠咬方五十二</ab>
+<ab xml:id="c010R09" type="column" n="R09">治癰疽方一</ab>
+<ab xml:id="c010L01" type="column" n="L01">病源論云、癰者、六府不和所生也、疽者、五藏不調</ab>
+<ab xml:id="c010L02" type="column" n="L02">所成也、凡腫一寸至二寸癤也、二寸至五寸癰也、</ab>
+<ab xml:id="c010L03" type="column" n="L03">五寸至一尺癰疽也、</ab>
+<ab xml:id="c010L04" type="column" n="L04">又云、腫高者、疥源淺、腫下者、疥源深、大熱者治、<hi rend="small">簡｜案、</hi></ab>
+<ab xml:id="c010L05" type="column" n="L05"><hi rend="small">病源、作｜易治、</hi>小熱者難治、</ab>
+<ab xml:id="c010L06" type="column" n="L06">崔禹云、五月勿食未成核菓及桃李棗發癰癤、</ab>
+<ab xml:id="c010L07" type="column" n="L07">千金方云、恒冷水射之、漬冷石熨之、日夜勿、<hi rend="small">簡案、｜勿據</hi></ab>
+<ab xml:id="c010L08" type="column" n="L08"><hi rend="small">外臺、當作｜勿止二字、</hi>待差住<hi rend="small">トム</hi>手、</ab>
+<ab xml:id="c010L09" type="column" n="L09">又云、此病忌麵<hi rend="small">ムキ</hi>酒<hi rend="small">サケ</hi>宍五辛等、</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">葛氏方云但灸其上百壯</ab>
+<ab xml:id="c011R02" type="column" n="R02">本草拾遺云、水蛭、人患癰疽毒腫、取十餘枚令嗍、</ab>
+<ab xml:id="c011R03" type="column" n="R03"><hi rend="small">簡案、嗍、證類本草、作嗢、注云、一作嗍、嗍、字書無所｜攷、唯龍龕手鑑、所六切、有音而無義、竊疑留宿字</hi></ab>
+<ab xml:id="c011R04" type="column" n="R04"><hi rend="small">體近似、故嗢｜訛爲嗍耳、</hi>病處無不差者、<hi rend="small">原註　今案、經心方云、｜以水蛭食、去惡血、</hi></ab>
+<ab xml:id="c011R05" type="column" n="R05">劉涓子方云、破甘<hi rend="small">ハセ</hi>蕉<hi rend="small">ヲハ</hi>根薄之、</ab>
+<ab xml:id="c011R06" type="column" n="R06">徐伯方云、搗苦苣<hi rend="small">チサ</hi>薄上、又食良、</ab>
+<ab xml:id="c011R07" type="column" n="R07">治丁創方　二</ab>
+<ab xml:id="c011R08" type="column" n="R08">病源論云、丁創者、風邪毒氣、持於肌肉所生也、初</ab>
+<ab xml:id="c011R09" type="column" n="R09">如風疹、搔破靑黃汗出、裏有赤黑脈如魚眼、亦黑</ab>
+<ab xml:id="c011L01" type="column" n="L01">久結、皆變爛成創、々下有深孔、如大針穿之狀、手</ab>
+<ab xml:id="c011L02" type="column" n="L02">足頭面骨節間者最急、毒入腹則煩悶<hi rend="small">ホンモン｜キウラヒウレ</hi>不住、或如</ab>
+<ab xml:id="c011L03" type="column" n="L03">醉、如此者、二三日便死也、</ab>
+<ab xml:id="c011L04" type="column" n="L04">此創、有十三種、其色白黑紅也、口有大小腫、非一</ab>
+<ab xml:id="c011L05" type="column" n="L05">樣、四支沈重、頭痛嘔逆、々者難治、</ab>
+<ab xml:id="c011L06" type="column" n="L06">千金方云、此病者、忌房猪魚韭<hi rend="small">アフ</hi>蒜酒酢麵<hi rend="small">ムキノコ</hi>葵<hi rend="small">アフヒ</hi>等、</ab>
+<ab xml:id="c011L07" type="column" n="L07">又見豹即死、大忌之、<hi rend="small">原註　今案、錄驗方云、七日不｜得食鹽及酒宍五辛生冷酢</hi></ab>
+<ab xml:id="c011L08" type="column" n="L08"><hi rend="small">滑者、不得帶赤者有毒、唯用白色者、○簡案、見豹｜即死、千金無所攷、唯有忌見床動見之即死之戒、</hi></ab>
+<ab xml:id="c011L09" type="column" n="L09"><hi rend="small">外臺引錄驗方云、蛇皮不得、帶赤有毒、純白｜者上、此注不得、上當補蛇皮二字義始通、</hi></ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">錄驗方云五香湯方　靑木　薰陸　沈香</ab>
+<ab xml:id="c012R02" type="column" n="R02">丁子　藿香<hi rend="small">各一｜兩</hi>　水三升煮取一升半分三<hi rend="small">タヒ</hi></ab>
+<ab xml:id="c012R03" type="column" n="R03">服得射香二分去<hi rend="small">ステヨ</hi>藿香<hi rend="small">原註　耆婆｜方同之</hi></ab>
+<ab xml:id="c012R04" type="column" n="R04">極要方云、搗<hi rend="small">ツキ</hi>芫蔚<hi rend="small">メハシキノ</hi>葉、薄腫上服汁<hi rend="small">ナヲ</hi>、令丁毒內消<hi rend="small">ユ</hi>、</ab>
+<ab xml:id="c012R05" type="column" n="R05">百濟新集方云、取菊葉合莖<hi rend="small">クキ</hi>、搗<hi rend="small">ツキ</hi>絞<hi rend="small">シホ</hi>取汁三升、頓服</ab>
+<ab xml:id="c012R06" type="column" n="R06">之、</ab>
+<ab xml:id="c012R07" type="column" n="R07">治中風口噤<hi rend="small">セル</hi>方　三</ab>
+<ab xml:id="c012R08" type="column" n="R08">病源論云、諸陽經筋、皆在<hi rend="small">リ</hi>於頭三陽之筋、並結入</ab>
+<ab xml:id="c012R09" type="column" n="R09">於頷<hi rend="small">カム</hi>頰<hi rend="small">ハフ｜ツラ</hi>夾於口、諸陽爲風寒所客、則筋急、故口噤</ab>
+<ab xml:id="c012L01" type="column" n="L01">不開也、</ab>
+<ab xml:id="c012L02" type="column" n="L02">葛氏方云、取大豆五升、熬令黃黑<hi rend="small">メ</hi>、以五升<hi rend="small">ノ</hi>酒漬取</ab>
+<ab xml:id="c012L03" type="column" n="L03">汁、以口灌之、</ab>
+<ab xml:id="c012L04" type="column" n="L04">千金方云、术<hi rend="small">ヲケラ</hi>四兩、酒三升、煮取一升、頓服之、</ab>
+<ab xml:id="c012L05" type="column" n="L05">又方、服淡竹瀝一升、</ab>
+<ab xml:id="c012L06" type="column" n="L06">新錄方云、灸承漿穴、在頤<hi rend="small">オトカヒ</hi>前下脣之下、</ab>
+<ab xml:id="c012L07" type="column" n="L07">又方灸頤尖十壯</ab>
+<ab xml:id="c012L08" type="column" n="L08">治中風口喎方　四</ab>
+<ab xml:id="c012L09" type="column" n="L09">病源論云、風邪入於足陽明手太陽之經過<hi rend="small">簡案｜病源</hi></ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01"><hi rend="small">作遇｜是</hi>寒則筋急引頰、故使口喎僻<hi rend="small">カタ</hi>言語不正、</ab>
+<ab xml:id="c013R02" type="column" n="R02">千金方云、炒大豆三升、令燋<hi rend="small">コカス</hi>、酒三升淋<hi rend="small">シタス</hi>取汁、頓服</ab>
+<ab xml:id="c013R03" type="column" n="R03">之一、</ab>
+<ab xml:id="c013R04" type="column" n="R04">集驗方云、取空靑如棗者、着口中、令<hi rend="small">スル</hi>咽<hi rend="small">ノム</hi>之即愈、<hi rend="small">原｜註</hi></ab>
+<ab xml:id="c013R05" type="column" n="R05"><hi rend="small">千金方、如豆｜一枚含之、</hi></ab>
+<ab xml:id="c013R06" type="column" n="R06">范汪方云、豉五升、茱萸<hi rend="small">カラシハシカミ</hi>一升、合煮三<hi rend="small">タヒ</hi>沸<hi rend="small">ワカ</hi>去滓<hi rend="small">カス</hi>、飲汁</ab>
+<ab xml:id="c013R07" type="column" n="R07">神驗、</ab>
+<ab xml:id="c013R08" type="column" n="R08">又方、兩手叉<hi rend="small">クム</hi>於頭上、隨僻<hi rend="small">カタル</hi>左右、灸肘<hi rend="small">ヒチ</hi>頭三四壯、</ab>
+<ab xml:id="c013R09" type="column" n="R09">治中風舌強<hi rend="small">コハクナル</hi>方　五</ab>
+<ab xml:id="c013L01" type="column" n="L01">病源論云、脾脈絡胃夾<hi rend="small">ハ</hi>咽<hi rend="small">ノト</hi>、連舌本散舌下、心之別</ab>
+<ab xml:id="c013L02" type="column" n="L02">脈、係<hi rend="small">カヽル</hi>舌本、今心脾二藏、受風邪、故舌強<hi rend="small">コハク</hi>不得語也、</ab>
+<ab xml:id="c013L03" type="column" n="L03">范汪方云、豉煮汁漸服一日、可數十過不頓多、</ab>
+<ab xml:id="c013L04" type="column" n="L04">又方、新<hi rend="small">キ</hi>好<hi rend="small">ヨキ</hi>桂削去皮搗、下篩以三指撮、着舌下</ab>
+<ab xml:id="c013L05" type="column" n="L05">咽<hi rend="small">ノム</hi>之、</ab>
+<ab xml:id="c013L06" type="column" n="L06">又方、灸廉泉穴、在頰下結喉上舌本、</ab>
+<ab xml:id="c013L07" type="column" n="L07">葛氏方云、灸第二第三椎上、百五十壯、</ab>
+<ab xml:id="c013L08" type="column" n="L08">治中風卒失音方　六</ab>
+<ab xml:id="c013L09" type="column" n="L09">病源論云、喉嚨<hi rend="small">ノント</hi>者、氣之所以上下也、喉<hi rend="small">簡案、今本｜病源、作會</hi></ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">厭者、聲之門戶也、舌者聲之機、口者聲之扉也、風</ab>
+<ab xml:id="c014R02" type="column" n="R02">寒客於喉厭之間、故卒然無音、故謂風<hi rend="small">簡案、原本｜作盛、今據</hi></ab>
+<ab xml:id="c014R03" type="column" n="R03"><hi rend="small">病源｜校改、</hi>失音不語、</ab>
+<ab xml:id="c014R04" type="column" n="R04">范汪方云、大豆一升、熬令焦、好酒二升、合煮令沸、</ab>
+<ab xml:id="c014R05" type="column" n="R05">隨人多少服、取令醉、<hi rend="small">原註　謂之｜大豆紫湯</hi></ab>
+<ab xml:id="c014R06" type="column" n="R06">千金方云、濃煮大豆汁含之豉<hi rend="small">タ</hi>良、</ab>
+<ab xml:id="c014R07" type="column" n="R07">又方、灸天窓百會穴、<hi rend="small">原註　新錄｜方同之</hi></ab>
+<ab xml:id="c014R08" type="column" n="R08">孟詵食經云、杏人<hi rend="small">カラモヽノ子</hi>三分、去<hi rend="small">リ</hi>皮熬、別搗<hi rend="small">ツキ</hi>作<hi rend="small">レ</hi>脂、桂心末</ab>
+<ab xml:id="c014R09" type="column" n="R09">一分、和如泥、取李核<hi rend="small">サネ</hi>許<hi rend="small">ハカリ</hi>、綿裏<hi rend="small">ツヽメ</hi>少咽<hi rend="small">ノメ</hi>之五夜一<hi rend="small">簡案、｜證類</hi></ab>
+<ab xml:id="c014L01" type="column" n="L01"><hi rend="small">本草、引孟詵、作綿裏含｜細細咽之日五夜三、</hi></ab>
+<ab xml:id="c014L02" type="column" n="L02">又方、搗梨汁一合、頓服之、</ab>
+<ab xml:id="c014L03" type="column" n="L03">治中風言語錯亂方　七</ab>
+<ab xml:id="c014L04" type="column" n="L04">病源論云、風耶者、謂風氣傷於人也、以身內血氣</ab>
+<ab xml:id="c014L05" type="column" n="L05">爲正外風氣爲耶<hi rend="small">爾</hi>內損<hi rend="small">簡案、今本病源、｜作腑臟內損、</hi>血氣外虛</ab>
+<ab xml:id="c014L06" type="column" n="L06">則爲風耶所傷<hi rend="small">ラル</hi>也、故病有五耶、一曰中風、二曰傷</ab>
+<ab xml:id="c014L07" type="column" n="L07">暑、三曰飲食勞倦、四曰中寒、五曰中濕、其爲<hi rend="small">タル</hi>病不</ab>
+<ab xml:id="c014L08" type="column" n="L08">同中<hi rend="small">アタル</hi>耶者甚時則不自覺知、狂惑妄言悲喜無度、</ab>
+<ab xml:id="c014L09" type="column" n="L09">是也、</ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">僧深方云　人參　茯苓　伏神　白术</ab>
+<ab xml:id="c015R02" type="column" n="R02">昌蒲<hi rend="small">各三｜兩</hi></ab>
+<ab xml:id="c015R03" type="column" n="R03">凡五物、水一斗、煮取二升半、去滓先食服八合</ab>
+<ab xml:id="c015R04" type="column" n="R04">日三、<hi rend="small">簡案、外臺引范汪、｜名五邪湯、即是、</hi></ab>
+<ab xml:id="c015R05" type="column" n="R05">范汪方云　伏神　昌蒲<hi rend="small">各三｜兩</hi>赤小豆<hi rend="small">三十枚</hi></ab>
+<ab xml:id="c015R06" type="column" n="R06">人參　伏苓<hi rend="small">各三兩</hi></ab>
+<ab xml:id="c015R07" type="column" n="R07">凡五物、水一斗、煮取二升半、分三服、<hi rend="small">簡案、外臺｜引錄驗、名</hi></ab>
+<ab xml:id="c015R08" type="column" n="R08"><hi rend="small">茯神湯、｜即是、</hi></ab>
+<ab xml:id="c015R09" type="column" n="R09">經心方云　烏頭<hi rend="small">一分｜炮</hi>恒山　甘草　葱利<hi rend="small">簡案｜未詳</hi></ab>
+<ab xml:id="c015L01" type="column" n="L01"><hi rend="small">何物、本草藜蘆一名葱苒、大吐｜上膈風涎、竊疑利是苒之訛、</hi>桃花<hi rend="small">各一分</hi></ab>
+<ab xml:id="c015L02" type="column" n="L02">五味好酒四升、煎取一升、頓服大吐<hi rend="small">トラ｜ハイ</hi>、</ab>
+<ab xml:id="c015L03" type="column" n="L03">治目入芒<hi rend="small">ノキ</hi>草沙石不出方　八</ab>
+<ab xml:id="c015L04" type="column" n="L04">葛氏方云、磨<hi rend="small">リ</hi>好書墨、以新筆染注<hi rend="small">ヲトシ</hi>瞳子上、</ab>
+<ab xml:id="c015L05" type="column" n="L05">又方、鹽豉各少々著水中臨視<hi rend="small">ミヨ</hi>之即出、</ab>
+<ab xml:id="c015L06" type="column" n="L06">廣濟方云、取少許甑<hi rend="small">コシキ</hi>帶、燒作灰、水服方寸七、立出、</ab>
+<ab xml:id="c015L07" type="column" n="L07">治眼方云、吞蠶<hi rend="small">カヒコ</hi>矢一枚、</ab>
+<ab xml:id="c015L08" type="column" n="L08">又方、灸足中<hi rend="small">ノ</hi>指<hi rend="small">ノ</hi>節上、隨目左右、<hi rend="small">原註　千金｜方同之、</hi></ab>
+<ab xml:id="c015L09" type="column" n="L09">范汪方云　瞿麥　干薑　凡二物、分等爲散、以</ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">井花水、服一刀圭、日三、</ab>
+<ab xml:id="c016R02" type="column" n="R02">治卒鼻衂方　九</ab>
+<ab xml:id="c016R03" type="column" n="R03">病源論云、肺開竅於鼻、熱乘於肺、則氣熱也、<hi rend="small">簡案、｜病源、</hi></ab>
+<ab xml:id="c016R04" type="column" n="R04"><hi rend="small">作熱乘於血｜則氣亦熱也、</hi>血氣俱熱、血隨氣發出於鼻爲衂<hi rend="small">ハナチ</hi>、</ab>
+<ab xml:id="c016R05" type="column" n="R05">醫門方云、上實<hi rend="small">ニチ</hi>下虛、其人必衂、々發從春至夏爲</ab>
+<ab xml:id="c016R06" type="column" n="R06">大陽衂、從秋至冬爲陽明衂、</ab>
+<ab xml:id="c016R07" type="column" n="R07">小品方云、干薑屑<hi rend="small">クス</hi>、龍骨末、吹之即止、</ab>
+<ab xml:id="c016R08" type="column" n="R08">千金方云、冷水淨漱口含水、以葦<hi rend="small">ヨシ</hi>管<hi rend="small">クタ</hi>中吹二<hi rend="small">ノ</hi>乳<hi rend="small">チヽノ</hi>中</ab>
+<ab xml:id="c016R09" type="column" n="R09">即止、</ab>
+<ab xml:id="c016L01" type="column" n="L01">又方、濕布薄項<hi rend="small">ノ</hi>上、</ab>
+<ab xml:id="c016L02" type="column" n="L02">葛氏方云、苦酒漬<hi rend="small">ヒタシ</hi>綿塞<hi rend="small">フサク</hi>鼻孔、</ab>
+<ab xml:id="c016L03" type="column" n="L03">又方、釜<hi rend="small">カマ</hi>底黑<hi rend="small">クロキ</hi>末、以吹<hi rend="small">フキ</hi>內<hi rend="small">イレ</hi>鼻中、</ab>
+<ab xml:id="c016L04" type="column" n="L04">廣濟方云、新汲<hi rend="small">ル</hi>水淋<hi rend="small">ヒタ</hi>頭<hi rend="small">ノ</hi>項<hi rend="small">ノ</hi>上六七斗、并<hi rend="small">ア</hi>將<hi rend="small">モ</hi>浸<hi rend="small">ヒタセ</hi>脚立</ab>
+<ab xml:id="c016L05" type="column" n="L05">效<hi rend="small">シルシアリ</hi>、</ab>
+<ab xml:id="c016L06" type="column" n="L06">范汪方云、書額上、作<hi rend="small">ツクレ</hi>由字、</ab>
+<ab xml:id="c016L07" type="column" n="L07">如意方云、取衂血以書其人額云、今日血忌字即</ab>
+<ab xml:id="c016L08" type="column" n="L08">止、<hi rend="small">簡案、醫心方、作今日血忌｜字即止、當隨今日甲乙、</hi></ab>
+<ab xml:id="c016L09" type="column" n="L09">廣利方云、濃<hi rend="small">ク</hi>研<hi rend="small">スル</hi>經墨點鼻中立効、<hi rend="small">簡案、醫心方、注｜經墨者、久墨也、</hi></ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">治百虫入耳方　十</ab>
+<ab xml:id="c017R02" type="column" n="R02">葛氏方云、以好苦<hi rend="small">ル</hi>酒、漬<hi rend="small">ヒタシ</hi>椒灌之、以起行便出、</ab>
+<ab xml:id="c017R03" type="column" n="R03">又方、搗生薑汁灌<hi rend="small">ソヽ</hi>之、韭汁<hi rend="small">タ</hi>佳、</ab>
+<ab xml:id="c017R04" type="column" n="R04">千金方云、桃葉塞耳立出、</ab>
+<ab xml:id="c017R05" type="column" n="R05">又方、以葱<hi rend="small">キ</hi>涕灌耳即出<hi rend="small">ツ</hi>、大驗、</ab>
+<ab xml:id="c017R06" type="column" n="R06">新錄方云、干薑末、吹耳中出<hi rend="small">ツ</hi>、</ab>
+<ab xml:id="c017R07" type="column" n="R07">又方、綿裏銅<hi rend="small">ノ</hi>屑<hi rend="small">ヲ</hi>塞耳、</ab>
+<ab xml:id="c017R08" type="column" n="R08">治食諸菓中毒方　十一</ab>
+<ab xml:id="c017R09" type="column" n="R09">養生要集云、取其餘類、燒作末、服方寸七、便吐出</ab>
+<ab xml:id="c017L01" type="column" n="L01">良、</ab>
+<ab xml:id="c017L02" type="column" n="L02">又方　甘草　貝齒　粉<hi rend="small">簡案、陶氏本草序例｜千金方、並作胡粉、</hi></ab>
+<ab xml:id="c017L03" type="column" n="L03">凡三物、分等作末、以水服良、</ab>
+<ab xml:id="c017L04" type="column" n="L04">又方以小兒<hi rend="small">簡案、醫心方、引本草兒｜下有溺字、證類序例同、</hi>乳汁二升、</ab>
+<ab xml:id="c017L05" type="column" n="L05">服之良、<hi rend="small">簡案、醫心方、服二｜升亦佳、千金方同、</hi></ab>
+<ab xml:id="c017L06" type="column" n="L06">又方、含白蜜嚼之、立愈、</ab>
+<ab xml:id="c017L07" type="column" n="L07">治食諸菜中毒方　十二</ab>
+<ab xml:id="c017L08" type="column" n="L08">葛氏方云、煮豉汁、飲、一二升、</ab>
+<ab xml:id="c017L09" type="column" n="L09">又方、煮葛<hi rend="small">クスノ</hi>根汁飲<hi rend="small">タ</hi>生嚼<hi rend="small">カム</hi>咽<hi rend="small">メ</hi>汁、</ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">養生要集云、搗<hi rend="small">ツキ</hi>胡麻、以水服二合、</ab>
+<ab xml:id="c018R02" type="column" n="R02">治食諸魚中毒方　十三</ab>
+<ab xml:id="c018R03" type="column" n="R03">小品方云、煮橘皮、淳飲之佳、<hi rend="small">簡案、淳、外臺｜作停冷二字、</hi></ab>
+<ab xml:id="c018R04" type="column" n="R04">又方、舂馬鞭<hi rend="small">クマツヽラ</hi>草、飲<hi rend="small">メ</hi>汁一升、即消去、</ab>
+<ab xml:id="c018R05" type="column" n="R05">又方、生薑<hi rend="small">ノ</hi>葉亦佳、</ab>
+<ab xml:id="c018R06" type="column" n="R06">集驗方云、煮<hi rend="small">ル</hi>蘆<hi rend="small">アシ</hi>根、取汁飲之、</ab>
+<ab xml:id="c018R07" type="column" n="R07">崔禹錫<hi rend="small">サキ</hi>食經云、犀角二兩、細切、以水四升、煮取二</ab>
+<ab xml:id="c018R08" type="column" n="R08">升、極<hi rend="small">メテ</hi>冷服之、</ab>
+<ab xml:id="c018R09" type="column" n="R09">錄驗方云、煮甘草二兩、飲之良、</ab>
+<ab xml:id="c018L01" type="column" n="L01">治食諸鳥中毒方　十四</ab>
+<ab xml:id="c018L02" type="column" n="L02">葛氏方云、服頭垢一錢七、</ab>
+<ab xml:id="c018L03" type="column" n="L03">又方、水漬豉取汁、飲數升、</ab>
+<ab xml:id="c018L04" type="column" n="L04">食經云、服大豆煮汁、良、</ab>
+<ab xml:id="c018L05" type="column" n="L05">治食諸宍中毒方　十五</ab>
+<ab xml:id="c018L06" type="column" n="L06">葛氏方云、以水五升、煮三升土、五六沸下之、食頃</ab>
+<ab xml:id="c018L07" type="column" n="L07">飲、上<hi rend="small">ウハ</hi>清<hi rend="small">ルヲ</hi>一升、</ab>
+<ab xml:id="c018L08" type="column" n="L08">錄驗方云、水六升煮大豆三升、取汁二升服之、</ab>
+<ab xml:id="c018L09" type="column" n="L09">又方、服土漿<hi rend="small">ツチノウタチ</hi>一二<hi rend="small">ヲル</hi>升、</ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01">千金方云、掘地三尺、取下土三升、以五升水、煮土</ab>
+<ab xml:id="c019R02" type="column" n="R02">五六沸、取上淸、飲一升、頓愈、</ab>
+<ab xml:id="c019R03" type="column" n="R03">小品方云、取其畜<hi rend="small">ケタモノ</hi>乾屎、末<hi rend="small">シ</hi>水服佳、</ab>
+<ab xml:id="c019R04" type="column" n="R04">治食諸菌<hi rend="small">タケ｜ヒラ</hi>中毒方　十六</ab>
+<ab xml:id="c019R05" type="column" n="R05">葛氏方云、掘地作坎、入<hi rend="small">簡案、醫心｜方、作以、</hi>水滿中攪之、服</ab>
+<ab xml:id="c019R06" type="column" n="R06">一二升、</ab>
+<ab xml:id="c019R07" type="column" n="R07">又方、濃煮大豆汁服之、</ab>
+<ab xml:id="c019R08" type="column" n="R08">又方　古賢口傳云、粟<hi rend="small">アハ</hi>粥服之、忽愈云云、</ab>
+<ab xml:id="c019R09" type="column" n="R09">治食蜀椒<hi rend="small">フミハシカミ</hi>毒方　十七</ab>
+<ab xml:id="c019L01" type="column" n="L01">葛氏方云、蜀椒閉<hi rend="small">タル</hi>口者有毒、食之氣便欲絕<hi rend="small">タエナム</hi>、及吐</ab>
+<ab xml:id="c019L02" type="column" n="L02">白沫<hi rend="small">アワ</hi>并吐<hi rend="small">ハキ</hi>下<hi rend="small">クス</hi>者、煮桂飲其汁、<hi rend="small">原註　崔禹錫｜食經、同之、</hi></ab>
+<ab xml:id="c019L03" type="column" n="L03">又方、多飲冷水、一二升、</ab>
+<ab xml:id="c019L04" type="column" n="L04">又方、以雞毛摘<hi rend="small">フル</hi>其咽<hi rend="small">ノトノ</hi>中、<hi rend="small">簡案、本草序例千金並｜云、雞毛燒吸煙、及水調</hi></ab>
+<ab xml:id="c019L05" type="column" n="L05"><hi rend="small">服、與此｜不同、</hi></ab>
+<ab xml:id="c019L06" type="column" n="L06">又方、食土一升許、<hi rend="small">原註　范汪｜方、飲土漿、</hi></ab>
+<ab xml:id="c019L07" type="column" n="L07">范汪方云、煮葵<hi rend="small">アフヒノ</hi>汁飲之、</ab>
+<ab xml:id="c019L08" type="column" n="L08">治食噎<hi rend="small">ムセル</hi>不下方　十八</ab>
+<ab xml:id="c019L09" type="column" n="L09">病源論云、食噎<hi rend="small">ムセル</hi>、此由藏氣冷而不理、津液澁少不</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01">能傳行、飲食入則噎塞不通、故謂之食噎<hi rend="small">ツカ</hi>、胃內痛<hi rend="small">メ</hi></ab>
+<ab xml:id="c020R02" type="column" n="R02">不得喘息<hi rend="small">ル</hi>、食不<hi rend="small">セル</hi>下<hi rend="small">リ</hi>是也、</ab>
+<ab xml:id="c020R03" type="column" n="R03">葛氏方云、以針三七過刺<hi rend="small">セル</hi>水中、東向飲其水良、</ab>
+<ab xml:id="c020R04" type="column" n="R04">又方、燒零羊角<hi rend="small">カマシヽ</hi>多少飲之、又以零羊角、摩噎</ab>
+<ab xml:id="c020R05" type="column" n="R05">上、又方、橘皮三兩、以水三升煮取一升、飲之、</ab>
+<ab xml:id="c020R06" type="column" n="R06">廣利方云、蜜一匙<hi rend="small">カヒ</hi>含細々嚥<hi rend="small">ノミ</hi>則下、<hi rend="small">原註　僧深｜方同之</hi></ab>
+<ab xml:id="c020R07" type="column" n="R07">治食諸魚骨哽<hi rend="small">ムセル</hi>方　十九</ab>
+<ab xml:id="c020R08" type="column" n="R08">葛氏方云、魚骨燒服少々、</ab>
+<ab xml:id="c020R09" type="column" n="R09">又方、鸕鷀<hi rend="small">ウ</hi>羽燒末、水服半錢、<hi rend="small">原註　今案、集驗方｜用屎、如意方用<unclear>羽</unclear>、</hi></ab>
+<ab xml:id="c020L01" type="column" n="L01">又方、燒魚網<hi rend="small">ヲ</hi>服之、</ab>
+<ab xml:id="c020L02" type="column" n="L02">龍門方云、取紙方寸、書作甲子字、以水服即下、</ab>
+<ab xml:id="c020L03" type="column" n="L03">又方、魚網覆<hi rend="small">オホ</hi>頭立下、又方、取獺<hi rend="small">カハ</hi>骨含之、立出、</ab>
+<ab xml:id="c020L04" type="column" n="L04">治食諸宍骨哽<hi rend="small">ムセル</hi>方　廿</ab>
+<ab xml:id="c020L05" type="column" n="L05">葛氏方云、白雄雞左右翮<hi rend="small">ツハサ</hi>大毛各一枚、燒末、水服</ab>
+<ab xml:id="c020L06" type="column" n="L06"><hi rend="small">簡案、原本作服水、｜今據外臺、校改、</hi>一刀圭、</ab>
+<ab xml:id="c020L07" type="column" n="L07">僧深方云、燒鷹屎下篩<hi rend="small">フルフ</hi>、服方寸七、</ab>
+<ab xml:id="c020L08" type="column" n="L08">新錄方云、醬淸一升服之、</ab>
+<ab xml:id="c020L09" type="column" n="L09">又方、酒服鹽灰、方寸七、</ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">治諸雜哽方　廿一</ab>
+<ab xml:id="c021R02" type="column" n="R02">葛氏方、刮<hi rend="small">コソケ</hi>東壁土、以酒和服、</ab>
+<ab xml:id="c021R03" type="column" n="R03">又方、末瞿麥<hi rend="small">ナテシコ</hi>、服方寸七、</ab>
+<ab xml:id="c021R04" type="column" n="R04">又方、以皂<hi rend="small">サイ</hi>莢<hi rend="small">トチノ</hi>屑<hi rend="small">クス</hi>、少々吹內鼻中、使得嚏<hi rend="small">ハナヒ</hi>哽出<hi rend="small">ツ</hi>、</ab>
+<ab xml:id="c021R05" type="column" n="R05">治誤吞水蛭方　廿二</ab>
+<ab xml:id="c021R06" type="column" n="R06">崔禹錫食經云、服馬蓼<hi rend="small">タテ</hi>汁、甚効也、</ab>
+<ab xml:id="c021R07" type="column" n="R07">治飲酒大醉欲死方　廿三</ab>
+<ab xml:id="c021R08" type="column" n="R08">養生要集云、赤小豆以水煮、取汁一升冷飲之、即</ab>
+<ab xml:id="c021R09" type="column" n="R09">解、</ab>
+<ab xml:id="c021L01" type="column" n="L01">又方、生葛<hi rend="small">クス</hi>根搗絞取汁、飲之、</ab>
+<ab xml:id="c021L02" type="column" n="L02">錄驗方云、煮菘<hi rend="small">タカ</hi>汁飲之、最佳、</ab>
+<ab xml:id="c021L03" type="column" n="L03">蘇敬本草注云、飲酒連日不解、方食軟<hi rend="small">ヤハラカナル</hi>熟柿、</ab>
+<ab xml:id="c021L04" type="column" n="L04">崔禹食經云、煮鯰<hi rend="small">ナマツ</hi>食之止醉、<hi rend="small">タ</hi>治酒病、</ab>
+<ab xml:id="c021L05" type="column" n="L05">今案、食經解酒毒物、</ab>
+<ab xml:id="c021L06" type="column" n="L06">寄居<hi rend="small">カムナ</hi>　蟹<hi rend="small">カニ</hi>　蠣<hi rend="small">カキ</hi>　丹黍<hi rend="small">キア</hi>　胡麻</ab>
+<ab xml:id="c021L07" type="column" n="L07">熟柿　葵葉<hi rend="small">アフヒ</hi>　苦菜<hi rend="small">チヤ</hi>　水芹<hi rend="small">セリ</hi>　菰<hi rend="small">コモノ</hi>根<hi rend="small">ネ</hi></ab>
+<ab xml:id="c021L08" type="column" n="L08"><hi rend="small">簡案、醫心方有鹿蹄子｜田中螺子、凡十二種、</hi></ab>
+<ab xml:id="c021L09" type="column" n="L09">治金創血不止方　廿四</ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">千金方云、燒人矢灰付之、<hi rend="small">原註　今案、麩<hi rend="small">テ</hi>｜馬矢封之、</hi></ab>
+<ab xml:id="c022R02" type="column" n="R02">范汪方云、蓮子<hi rend="small">ウチハタシノ</hi>草汁、注中止<hi rend="small">ヤム</hi>、冬月末、干者付之、</ab>
+<ab xml:id="c022R03" type="column" n="R03">治毒箭所傷方　廿五</ab>
+<ab xml:id="c022R04" type="column" n="R04">葛氏方云、搗藍<hi rend="small">ヱ</hi>靑絞<hi rend="small">シホ</hi>汁、飲并薄<hi rend="small">ツク</hi>創、無藍紺葦<hi rend="small">簡案、｜千金</hi></ab>
+<ab xml:id="c022R05" type="column" n="R05"><hi rend="small">作靑布｜漬三字、</hi>絞汁飲之、<hi rend="small">タ</hi>以汁灌<hi rend="small">ソヽク</hi>創<hi rend="small">ノ</hi>中、<hi rend="small">原註　小品｜方、同之、</hi></ab>
+<ab xml:id="c022R06" type="column" n="R06">又方、煮藕<hi rend="small">ハス</hi>飲汁多々益善<hi rend="small">シ</hi>、</ab>
+<ab xml:id="c022R07" type="column" n="R07">千金方云、煮蘆<hi rend="small">アシ</hi>根、飲汁一二升、</ab>
+<ab xml:id="c022R08" type="column" n="R08">集驗方云、剝<hi rend="small">ハク</hi>菜白皮、去<hi rend="small">ルテ</hi>上黑者、以裏之、菜白汁入</ab>
+<ab xml:id="c022R09" type="column" n="R09">創、冬月用菜根皮汁、</ab>
+<ab xml:id="c022L01" type="column" n="L01">治鐵箭鏑<hi rend="small">ヒキ</hi>錐<hi rend="small">キリ</hi>刀醫針<hi rend="small">シンノ</hi>不出方、廿六</ab>
+<ab xml:id="c022L02" type="column" n="L02">葛氏方云、搗<hi rend="small">ツ</hi>杏人<hi rend="small">カラモヽノサネ</hi>塗<hi rend="small">ヌル</hi>之、<hi rend="small">原註　錄驗｜方、同之、</hi></ab>
+<ab xml:id="c022L03" type="column" n="L03">又方、取鹿角、燒作灰、猪膏和傅之、</ab>
+<ab xml:id="c022L04" type="column" n="L04">千金方云、白蘞<hi rend="small">ヤフカラ</hi>半夏<hi rend="small">ホソクミ</hi>分等末、酒服、方寸七、日三、<hi rend="small">原｜註</hi></ab>
+<ab xml:id="c022L05" type="column" n="L05"><hi rend="small">今案、錄驗方同之、輕淺創十日出、深創廿日｜出、終遂不停宍中、○簡案、據千金方衍遂字、</hi></ab>
+<ab xml:id="c022L06" type="column" n="L06">小品方云　牡丹一分　白蘞一分末、酒服方寸</ab>
+<ab xml:id="c022L07" type="column" n="L07">七、日三自出、<hi rend="small">原註　千金方｜白蘞二分</hi></ab>
+<ab xml:id="c022L08" type="column" n="L08">又方、取婦人月經衣已污<hi rend="small">ケカル</hi>者、燒末、酒服日三、立</ab>
+<ab xml:id="c022L09" type="column" n="L09">出、<hi rend="small">原註　集驗｜方同之</hi></ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">錄驗方云、麻子三升作末、以水和使得三升汁、溫</ab>
+<ab xml:id="c023R02" type="column" n="R02">服之、須臾出<hi rend="small">ツ</hi>、</ab>
+<ab xml:id="c023R03" type="column" n="R03">醫門方云、栝樓<hi rend="small">カラスウリ</hi>搗<hi rend="small">リ</hi>薄<hi rend="small">ツク</hi>瘡上、日三自出、</ab>
+<ab xml:id="c023R04" type="column" n="R04">治竹木壯刺<hi rend="small">セル</hi>在宍中不出方　廿七<hi rend="small">簡案、揚雄方言云、｜凡草木刺人、北燕</hi></ab>
+<ab xml:id="c023R05" type="column" n="R05"><hi rend="small">朝鮮之間、謂之壯、郭璞注、今淮南人｜亦呼壯、々傷也、此言壯刺、蓋其義也、</hi></ab>
+<ab xml:id="c023R06" type="column" n="R06">葛氏方云、取牛膝<hi rend="small">井ノコツチ</hi>根莖合搗以飾薄<hi rend="small">ク</hi>之創口雖合</ab>
+<ab xml:id="c023R07" type="column" n="R07">自出<hi rend="small">ツ</hi></ab>
+<ab xml:id="c023R08" type="column" n="R08">又方、燒鹿角末、以水和塗之立出、遠久者、不過</ab>
+<ab xml:id="c023R09" type="column" n="R09">一宿、</ab>
+<ab xml:id="c023L01" type="column" n="L01">又方、搗烏<hi rend="small">ウメノミ</hi>梅、水和塗上、立出<hi rend="small">ツ</hi>、<hi rend="small">原註　今案、集｜驗方白梅、</hi></ab>
+<ab xml:id="c023L02" type="column" n="L02">又方、嚼<hi rend="small">カム</hi>豉<hi rend="small">クキ</hi>塗<hi rend="small">ヌレ</hi>之、</ab>
+<ab xml:id="c023L03" type="column" n="L03">錄驗方去、末<hi rend="small">ニル</hi>王不<hi rend="small">ソ</hi>留<hi rend="small">セ</hi>行、服即出、</ab>
+<ab xml:id="c023L04" type="column" n="L04">治湯火燒灼<hi rend="small">タヽレ</hi>方　廿八</ab>
+<ab xml:id="c023L05" type="column" n="L05">葛氏方云、破雞子白<hi rend="small">シロ</hi>塗之、</ab>
+<ab xml:id="c023L06" type="column" n="L06">又方、以豆醬塗之、此二藥、皆能不痛不成瘡、</ab>
+<ab xml:id="c023L07" type="column" n="L07">又方、末石膏塗之、立愈、</ab>
+<ab xml:id="c023L08" type="column" n="L08">極要方云、削<hi rend="small">ケツ</hi>梨帖<hi rend="small">ツク</hi>不爛<hi rend="small">タヽレ</hi>易愈、</ab>
+<ab xml:id="c023L09" type="column" n="L09">千金方云、榆<hi rend="small">ヤニレ</hi>白皮、嚼塗之、</ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01">龍門方云、新出牛屎、塗差<hi rend="small">イユ</hi>、</ab>
+<ab xml:id="c024R02" type="column" n="R02">又方、菜柴<hi rend="small">ツハキシハ</hi>灰、和水塗差、</ab>
+<ab xml:id="c024R03" type="column" n="R03">治從車馬并高所落方　廿九</ab>
+<ab xml:id="c024R04" type="column" n="R04">葛氏方云、取茅菰<hi rend="small">カヤ</hi>藕<hi rend="small">ハスノ</hi>根葉、<hi rend="small">簡案、外臺引肘｜後、作茅連根葉、</hi>搗絞服</ab>
+<ab xml:id="c024R05" type="column" n="R05">汁一二升、不過三四服愈、</ab>
+<ab xml:id="c024R06" type="column" n="R06">又方、末鹿角、酒服方寸七、日三、</ab>
+<ab xml:id="c024R07" type="column" n="R07">又方、地黃干<hi rend="small">ヒメハテシキ</hi>生在隨、<hi rend="small">簡案、恐是隨在之訛、今｜本千金文、與此不同、</hi>宜</ab>
+<ab xml:id="c024R08" type="column" n="R08">用服取消、<hi rend="small">原註　千金方醫｜門方同之、</hi></ab>
+<ab xml:id="c024R09" type="column" n="R09">極要方云、服席䰟屑<hi rend="small">ノル</hi>神驗、能治瘀<hi rend="small">タマル</hi>血、</ab>
+<ab xml:id="c024L01" type="column" n="L01">千金方云、折疼痛<hi rend="small">ホネヲリイタシ</hi>、<hi rend="small">簡案、今本千金、｜作傷折疼痛、</hi>煩躁啼叫<hi rend="small">サケフ</hi>、不得</ab>
+<ab xml:id="c024L02" type="column" n="L02">臥、取鼠矢燒末篩、以猪膏和、塗痛上、即安、</ab>
+<ab xml:id="c024L03" type="column" n="L03">治犬嚙人方　卅</ab>
+<ab xml:id="c024L04" type="column" n="L04">病源論云、凡被狗嚙創、忌食落葵、雖差經一二年、</ab>
+<ab xml:id="c024L05" type="column" n="L05">々重發、</ab>
+<ab xml:id="c024L06" type="column" n="L06">葛氏方云、以沸<hi rend="small">ニタテル</hi>湯和灰、以塗創上、又苦<hi rend="small">ル</hi>酒和、塗</ab>
+<ab xml:id="c024L07" type="column" n="L07">之、</ab>
+<ab xml:id="c024L08" type="column" n="L08">又方、以熱<hi rend="small">ル</hi>牛矢塗之、</ab>
+<ab xml:id="c024L09" type="column" n="L09">又方、搗干薑、服二方寸七、</ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/24"/>
+<ab xml:id="c025R01" type="column" n="R01">又方、以頭<hi rend="small">ノ</hi>垢<hi rend="small">カ</hi>、少々內創中、</ab>
+<ab xml:id="c025R02" type="column" n="R02">集驗方云、以火灸<hi rend="small">セ</hi>脂<hi rend="small">アフラ</hi>灌<hi rend="small">ソヽ</hi>創中、又取、竈中熱灰粉、</ab>
+<ab xml:id="c025R03" type="column" n="R03">創中裹縛、立愈<hi rend="small">原註　葛氏｜方、同之、</hi></ab>
+<ab xml:id="c025R04" type="column" n="R04">治馬咋<hi rend="small">クヒ</hi>蹋<hi rend="small">フム</hi>人方　卅一</ab>
+<ab xml:id="c025R05" type="column" n="R05">葛氏方云、割雞冠<hi rend="small">トサカ</hi>血瀝<hi rend="small">シタヽ</hi>、着創<hi rend="small">ノ</hi>中三下、</ab>
+<ab xml:id="c025R06" type="column" n="R06">又方、月經博<hi rend="small">ハク</hi><hi rend="small">簡案、外臺作｜敷、此當薄訛</hi>上最良、</ab>
+<ab xml:id="c025R07" type="column" n="R07">極要方云、馬鞭<hi rend="small">クマツヽラ</hi>鞘長二寸、鼠矢二七枚、合燒末、以</ab>
+<ab xml:id="c025R08" type="column" n="R08">膏和塗之、立驗、</ab>
+<ab xml:id="c025R09" type="column" n="R09">小品方云、搗車前<hi rend="small">オヲハコ</hi>葉、傅之、</ab>
+<ab xml:id="c025L01" type="column" n="L01">經心方云、末雄黃、傅瘡上、日一、</ab>
+<ab xml:id="c025L02" type="column" n="L02">又方、用銅靑、傅瘡中、好、</ab>
+<ab xml:id="c025L03" type="column" n="L03">治衆蛇螫<hi rend="small">サス</hi>人方　卅二</ab>
+<ab xml:id="c025L04" type="column" n="L04">病源論云、凡中蛇者、勿正言其名、惡蛇之類甚多、</ab>
+<ab xml:id="c025L05" type="column" n="L05">蛇毒之猛者中人、不即治、多死、</ab>
+<ab xml:id="c025L06" type="column" n="L06">又云、入林中行有落人頸<hi rend="small">クヒ</hi>背<hi rend="small">セナカ</hi>上者、然自不甚嚙人、</ab>
+<ab xml:id="c025L07" type="column" n="L07">嚙人必死、此蛇無正形、大者不過四五尺、世人呼</ab>
+<ab xml:id="c025L08" type="column" n="L08">爲靑條蛇、其尾二三寸、色黑者名燋尾、毒衆、<hi rend="small">簡案、｜病源</hi></ab>
+<ab xml:id="c025L09" type="column" n="L09"><hi rend="small">作｜最、</hi>猛烈中<hi rend="small">アタル</hi>人、立死、</ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">又云、凡蛇創未愈<hi rend="small">イユ</hi>、禁熱食熱食、便發、</ab>
+<ab xml:id="c026R02" type="column" n="R02">葛氏方云、中蛇毒、勿得渡水、渡水則痛甚於初螫、</ab>
+<ab xml:id="c026R03" type="column" n="R03">雖車舡<hi rend="small">タ</hi>不免、搗葎<hi rend="small">ムクラ</hi>草、以傅瘡上、立愈、</ab>
+<ab xml:id="c026R04" type="column" n="R04">又方、搗<hi rend="small">ク</hi>生菽、絞取汁飲、少々以滓薄之、</ab>
+<ab xml:id="c026R05" type="column" n="R05">又方、挼<hi rend="small">モム</hi>靑藍薄之、</ab>
+<ab xml:id="c026R06" type="column" n="R06">又方、嚼<hi rend="small">カム</hi>干薑傅瘡上、<hi rend="small">原註　耆婆｜方屑薄之、</hi></ab>
+<ab xml:id="c026R07" type="column" n="R07">僧深方云、以頭垢<hi rend="small">アカ</hi>着創中、大良、</ab>
+<ab xml:id="c026R08" type="column" n="R08">千金方云、灸上三七壯、又方、搗葵取汁、服之、</ab>
+<ab xml:id="c026R09" type="column" n="R09">集驗方云、搗大蒜<hi rend="small">ヒル</hi>塗之、即愈、</ab>
+<ab xml:id="c026L01" type="column" n="L01">蘇敬本草注云、搗落石<hi rend="small">ツタ</hi>絞<hi rend="small">シホリ</hi>洗<hi rend="small">ヒ</hi>之、并服良、</ab>
+<ab xml:id="c026L02" type="column" n="L02">龍門方云、蜂<hi rend="small">ハチ</hi>巢<hi rend="small">スノ</hi>燒灰封、差、又方、搗梨付之、<hi rend="small">原註｜耆婆</hi></ab>
+<ab xml:id="c026L03" type="column" n="L03"><hi rend="small">方、同｜之、</hi></ab>
+<ab xml:id="c026L04" type="column" n="L04">本草云、蛇虺<hi rend="small">クキ</hi>百虫毒、雄黃巴豆麝香干薑並解之、</ab>
+<ab xml:id="c026L05" type="column" n="L05"><hi rend="small">原註　范汪方、雄｜黃干薑同之、</hi></ab>
+<ab xml:id="c026L06" type="column" n="L06">治卒心腹俱痛、欲死方、卅三</ab>
+<ab xml:id="c026L07" type="column" n="L07">病源論云、心腹痛者、由府藏虛弱風寒客<hi rend="small">イリテ</hi>於其間</ab>
+<ab xml:id="c026L08" type="column" n="L08">之故也、</ab>
+<ab xml:id="c026L09" type="column" n="L09">葛氏方云、桂心三兩、切、以水一升八合、煮淳八合、</ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">去滓頓服、無桂者干薑<hi rend="small">タ</hi>良、</ab>
+<ab xml:id="c027R02" type="column" n="R02">又方、搗生昌蒲根汁、少々令下咽即愈、</ab>
+<ab xml:id="c027R03" type="column" n="R03">醫門方云、以沸湯一升、和鹽二合、服之佳、</ab>
+<ab xml:id="c027R04" type="column" n="R04">僧深方云、吳朱萸二升、以酒五升、煮取二升、分三</ab>
+<ab xml:id="c027R05" type="column" n="R05">服甚良、<hi rend="small">タ</hi>以水可煮之、<hi rend="small">簡案、可字疑｜當在以字上、</hi></ab>
+<ab xml:id="c027R06" type="column" n="R06">經心方云、黃連八兩、水七升、煮取一升五合、分服</ab>
+<ab xml:id="c027R07" type="column" n="R07">五合日三、</ab>
+<ab xml:id="c027R08" type="column" n="R08">治卒霍亂方　卅四</ab>
+<ab xml:id="c027R09" type="column" n="R09">病源論云、霍亂者、由人溫涼不調陰陽淸濁二氣</ab>
+<ab xml:id="c027L01" type="column" n="L01">有相干<hi rend="small">ヲカス</hi>亂之時、其亂在腸胃之間者、自過飲食而</ab>
+<ab xml:id="c027L02" type="column" n="L02">變發、則心腹絞痛<hi rend="small">シホリイタム</hi>、其有先心痛者、則先吐先腹痛</ab>
+<ab xml:id="c027L03" type="column" n="L03">者、則先下利、心腹並痛者、吐利、霍亂有三名、一名</ab>
+<ab xml:id="c027L04" type="column" n="L04">胃反、言其胃氣虛逆反吐飲食也、二名霍亂、言其</ab>
+<ab xml:id="c027L05" type="column" n="L05">病揮霍之間便致繚亂也、三名走哺<hi rend="small">カム</hi>、言其哺食變</ab>
+<ab xml:id="c027L06" type="column" n="L06">逆者也、</ab>
+<ab xml:id="c027L07" type="column" n="L07">千金方、凡諸霍亂、忌米飲、胃中得米即吐不止、<hi rend="small">簡｜案、</hi></ab>
+<ab xml:id="c027L08" type="column" n="L08"><hi rend="small">不止原本作藥心、今據｜千金及醫心方、校改、</hi>與厚朴良、</ab>
+<ab xml:id="c027L09" type="column" n="L09">又云、此病定已、一日不食爲佳、仍須三日少々</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">與粥、三日已後、乃恣意食息也、</ab>
+<ab xml:id="c028R02" type="column" n="R02">錄驗方云、單煮厚朴、飲一二升有效、</ab>
+<ab xml:id="c028R03" type="column" n="R03">又方、煮梨葉服之、<hi rend="small">原註　醫門方、同之、○簡案、醫｜心方注、引醫門方云、取梨枝</hi></ab>
+<ab xml:id="c028R04" type="column" n="R04"><hi rend="small">葉一大握、以水二升｜煮取一升、頓服立差、</hi></ab>
+<ab xml:id="c028R05" type="column" n="R05">小品方云、取藿香一把、以水四升、煮取一升、頓服</ab>
+<ab xml:id="c028R06" type="column" n="R06">立愈、<hi rend="small">原註　今案、本草云、｜一把重二兩爲正、</hi></ab>
+<ab xml:id="c028R07" type="column" n="R07">又方、煮靑木香、汁飲至佳、</ab>
+<ab xml:id="c028R08" type="column" n="R08">醫門方云、吐下不止者、煮百<hi rend="small">モヽカヘリ</hi>沸湯細々添生水熱</ab>
+<ab xml:id="c028R09" type="column" n="R09">飲之、<hi rend="small">原註　今案、那繁論云、熟水一升、生水一升、相｜和飲之良、○簡案、那繁當是刪繁、然醫心方</hi></ab>
+<ab xml:id="c028L01" type="column" n="L01"><hi rend="small">源順和名抄等、並｜作那繁、故仍其舊、</hi></ab>
+<ab xml:id="c028L02" type="column" n="L02">通玄方云、木瓜煮作飲、服之、<hi rend="small">原註　今案、本草陶注｜云、若實并枝、煮飲之、</hi></ab>
+<ab xml:id="c028L03" type="column" n="L03">救急單驗方云、桂三兩煮汁、取一盞頓服驗、</ab>
+<ab xml:id="c028L04" type="column" n="L04">蘇敬本草云、絞<hi rend="small">シホ</hi>痛者、粟<hi rend="small">アハ</hi>米泔<hi rend="small">ユスル</hi>汁、飲數升立差、</ab>
+<ab xml:id="c028L05" type="column" n="L05">小品方云、洞下腹痛者、以生艾<hi rend="small">ヨモキ</hi>一把、以水三升、煮</ab>
+<ab xml:id="c028L06" type="column" n="L06">得一升、頓服之良、</ab>
+<ab xml:id="c028L07" type="column" n="L07">葛氏方云、轉筋<hi rend="small">コムラカヘリ</hi>者、苦<hi rend="small">ル</hi>酒和粉塗痛上、不能語者、飲</ab>
+<ab xml:id="c028L08" type="column" n="L08">竹瀝少々許、</ab>
+<ab xml:id="c028L09" type="column" n="L09">陶景本草注云、霍亂轉筋者、但呼木瓜、名及書上</ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/28"/>
+<ab xml:id="c029R01" type="column" n="R01">良、作木瓜字皆愈、</ab>
+<ab xml:id="c029R02" type="column" n="R02">治任身胎墮<hi rend="small">オチ｜オロシコレチ</hi>血不止方、卅五</ab>
+<ab xml:id="c029R03" type="column" n="R03">病源論云、此由墮胎之時餘血不盡、故令腹痛、</ab>
+<ab xml:id="c029R04" type="column" n="R04">葛氏方云、艾<hi rend="small">ヨモキ</hi>半斤、酒四升、煮取一升、頓服之、</ab>
+<ab xml:id="c029R05" type="column" n="R05">撰集要方云、烏翼<hi rend="small">ハネ</hi>毛燒、三指撮<hi rend="small">ヒサ</hi>着酒服之、</ab>
+<ab xml:id="c029R06" type="column" n="R06">又方、燒雞毛、服<hi rend="small">タ</hi>佳、</ab>
+<ab xml:id="c029R07" type="column" n="R07">僧深方云、丹參十二兩、酒五升、煮取三升、分三服</ab>
+<ab xml:id="c029R08" type="column" n="R08">即愈、</ab>
+<ab xml:id="c029R09" type="column" n="R09">令易產方　卅六</ab>
+<ab xml:id="c029L01" type="column" n="L01">產經云、任身垂七月、常可服丹參膏、坐臥之間不</ab>
+<ab xml:id="c029L02" type="column" n="L02">覺忽生也、以溫酒服、如棗核<hi rend="small">ヒネ</hi>日三、</ab>
+<ab xml:id="c029L03" type="column" n="L03">小品方云、馬銜<hi rend="small">クツハミ</hi>一<hi rend="small">ツノ</hi>枚、覺痛<hi rend="small">イタム</hi>時、左手持之、</ab>
+<ab xml:id="c029L04" type="column" n="L04">子母秘錄云、帶獺<hi rend="small">カハ</hi>皮吉、</ab>
+<ab xml:id="c029L05" type="column" n="L05">治產難方　卅七</ab>
+<ab xml:id="c029L06" type="column" n="L06">病源論云、產難者、凡有數種、或先漏胞去血<hi rend="small">ル</hi>子藏</ab>
+<ab xml:id="c029L07" type="column" n="L07">干燥<hi rend="small">カワク</hi>、或子宮宿挾<hi rend="small">ハサム</hi>疾病、或觸犯禁忌、或產時未至、</ab>
+<ab xml:id="c029L08" type="column" n="L08">便卽驚動、穢露早下、子道干<hi rend="small">ヒ</hi>澁<hi rend="small">シフ</hi>、婦力瘦弱、皆令產</ab>
+<ab xml:id="c029L09" type="column" n="L09">難、凡腹痛腰未痛者、未產、腹腰連痛者、卽產也、</ab>
+<pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/29"/>
+<ab xml:id="c030R01" type="column" n="R01">產經云、產難時、皆開門戶窓窖瓶釜一切有蓋之</ab>
+<ab xml:id="c030R02" type="column" n="R02">類大効、</ab>
+<ab xml:id="c030R03" type="column" n="R03">又方</ab>
+<ab xml:id="c030R04" type="column" n="R04"><g type="graphic-sign">□</g><hi rend="small">以朱書｜吞之良</hi>　又方　<g type="graphic-sign">□</g><hi rend="small">燒作灰以｜水服卽生</hi></ab>
+<ab xml:id="c030R05" type="column" n="R05">又方、取眞當歸<hi rend="small">カラノウマセリ｜カハセリ　オモセリ</hi>、使產者左右手持之卽生、一云、</ab>
+<ab xml:id="c030R06" type="column" n="R06">用槐子、</ab>
+<ab xml:id="c030R07" type="column" n="R07">又方、以大麻子二七枚、吞之立生、</ab>
+<ab xml:id="c030R08" type="column" n="R08">又方、取弓弩<hi rend="small">オホユミ</hi>弦、令帶產者腰中良、</ab>
+<ab xml:id="c030L01" type="column" n="L01">葛氏方云、吞大豆三枚、又方、吞槐<hi rend="small">エン</hi>子三枚、</ab>
+<ab xml:id="c030L02" type="column" n="L02">錄驗方云、破大豆、以夫名字書豆中、合吞之卽生、</ab>
+<ab xml:id="c030L03" type="column" n="L03">新錄方云、葵<hi rend="small">アフヒ</hi>子<hi rend="small">ラ</hi>二七枚服之、</ab>
+<ab xml:id="c030L04" type="column" n="L04">治逆生方　卅八</ab>
+<ab xml:id="c030L05" type="column" n="L05">病源論云、逆產猶初覺腹痛、產時未到、驚動復早、</ab>
+<ab xml:id="c030L06" type="column" n="L06">兒轉未竟、便用力產、則令逆也、或觸犯禁忌所爲、</ab>
+<ab xml:id="c030L07" type="column" n="L07">集驗方云、逆生橫生不出手足先見方、其父名書</ab>
+<ab xml:id="c030L08" type="column" n="L08">兒足下卽順、</ab>
+<ab xml:id="c030L09" type="column" n="L09">又方、以鹽塗兒足底、又可忽搔<hi rend="small">カキ</hi>爪之、</ab>
+<pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/30"/>
+<ab xml:id="c031R01" type="column" n="R01">產經云逆生符文　<g type="graphic-sign">□</g>　<g type="graphic-sign">□</g><hi rend="small">以朱書吞｜之大吉</hi></ab>
+<ab xml:id="c031R02" type="column" n="R02">又云、逆生手足先出者、方取三家飯、置兒手內</ab>
+<ab xml:id="c031R03" type="column" n="R03">卽順、</ab>
+<ab xml:id="c031R04" type="column" n="R04">新錄方云、取三家水、服并洗手卽順生、</ab>
+<ab xml:id="c031R05" type="column" n="R05">僧深方云、熬<hi rend="small">イリテ</hi>葵子令黃、三指撮酒服之、</ab>
+<ab xml:id="c031R06" type="column" n="R06">治橫產方　卅九</ab>
+<ab xml:id="c031R07" type="column" n="R07">病源論云、橫生者、產時未到、始覺腹痛驚動損、<hi rend="small">簡｜案、</hi></ab>
+<ab xml:id="c031R08" type="column" n="R08"><hi rend="small">損病源作｜傷早二字、</hi>兒轉未竟、便用力產之、故令橫生、</ab>
+<ab xml:id="c031L01" type="column" n="L01">產經云、取舂杵<hi rend="small">キネノ</hi>頭糠<hi rend="small">ヌカ</hi>、刮<hi rend="small">キトル</hi>如彈丸、酒服之、卽順生、</ab>
+<ab xml:id="c031L02" type="column" n="L02">小品方云、栝樓<hi rend="small">カラスウリ</hi>實中子一枚、削去尖<hi rend="small">トカレタル</hi>者、以水漿吞</ab>
+<ab xml:id="c031L03" type="column" n="L03">之立產、</ab>
+<ab xml:id="c031L04" type="column" n="L04">葛氏方云、服水銀、如大豆二枚、</ab>
+<ab xml:id="c031L05" type="column" n="L05">又方、取梁<hi rend="small">ウツハリノ</hi>上塵三指撮服、</ab>
+<ab xml:id="c031L06" type="column" n="L06">又方、燒鐵<hi rend="small">カナ</hi>杵<hi rend="small">キネ</hi>令赤、內<hi rend="small">イレ</hi>酒中飲之、</ab>
+<ab xml:id="c031L07" type="column" n="L07">又方、燒斧<hi rend="small">ヲノ</hi>如上、</ab>
+<ab xml:id="c031L08" type="column" n="L08">集驗方云、菟絲<hi rend="small">ネナシカツラ</hi>子酒若米汁、服方寸七卽出、</ab>
+<ab xml:id="c031L09" type="column" n="L09">又方、車前<hi rend="small">オヽハコ</hi>子服之、如上法、</ab>
+<pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/31"/>
+<ab xml:id="c032R01" type="column" n="R01">治子死腹中方　卌</ab>
+<ab xml:id="c032R02" type="column" n="R02">病源論云、此或可驚動倒仆、或染溫役傷寒取毒</ab>
+<ab xml:id="c032R03" type="column" n="R03">入於胞藏、致令胎死、其候當胎處冷<hi rend="small">ヒヤカナル</hi>爲胎已死也、</ab>
+<ab xml:id="c032R04" type="column" n="R04"><hi rend="small">簡案、此論與今本病源大異、千金｜外臺、亦無所攷、疑是他書之文、</hi></ab>
+<ab xml:id="c032R05" type="column" n="R05">小品方云、吞水銀一兩急出、</ab>
+<ab xml:id="c032R06" type="column" n="R06">又方、搗弓<hi rend="small">オハキ</hi>窮<hi rend="small">カツラ</hi>、酒服方寸七、神良、</ab>
+<ab xml:id="c032R07" type="column" n="R07">僧深方云、取牛膝<hi rend="small">井ノコツチ</hi>根兩株、拍<hi rend="small">ウチ</hi>破<hi rend="small">末</hi>以沸湯汲、<hi rend="small">簡案、醫｜心方、作</hi></ab>
+<ab xml:id="c032R08" type="column" n="R08"><hi rend="small">液、字書｜液灌也、</hi>之飲汁兒立出、</ab>
+<ab xml:id="c032R09" type="column" n="R09">又方、好書墨三寸末、一頓飲之卽下、</ab>
+<ab xml:id="c032L01" type="column" n="L01">葛氏方云、以苦酒煮大豆、令濃漉<hi rend="small">コシ</hi>、取汁服三升、死</ab>
+<ab xml:id="c032L02" type="column" n="L02">胎卽下、</ab>
+<ab xml:id="c032L03" type="column" n="L03">龍門方云、桃根者、<hi rend="small">簡案、疑｜是煮字、</hi>濃用浴膝下立出、</ab>
+<ab xml:id="c032L04" type="column" n="L04">千金方云、以牛屎、塗母腹上立出、</ab>
+<ab xml:id="c032L05" type="column" n="L05">產經云、取瞿麥一把、煮二三沸、飲其汁立出、一方</ab>
+<ab xml:id="c032L06" type="column" n="L06">治<hi rend="small">簡案、醫心方、｜引小品、作篩、</hi>下、服方寸七、</ab>
+<ab xml:id="c032L07" type="column" n="L07">又方　<g type="graphic-sign">□</g>　<g type="graphic-sign">□</g><hi rend="small">此二符以朱｜書吞之卽生</hi></ab>
+<ab xml:id="c032L08" type="column" n="L08">治胞衣不出方　卌一</ab>
+<pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/32"/>
+<ab xml:id="c033R01" type="column" n="R01">病源論云、有產兒出而胞不落者、世謂之息胞、由</ab>
+<ab xml:id="c033R02" type="column" n="R02">產出而體疲<hi rend="small">ツカレ</hi>不能更用氣、<hi rend="small">簡案、病源氣｜下有產字、</hi>胞經停之</ab>
+<ab xml:id="c033R03" type="column" n="R03">間、外冷氣乘之、則血道澁、故胞不出、若挽<hi rend="small">ヒキテ</hi>其胞系</ab>
+<ab xml:id="c033R04" type="column" n="R04">斷者、其胞上<hi rend="small">ホレ</hi>則斃人、</ab>
+<ab xml:id="c033R05" type="column" n="R05">產經云　<g type="graphic-sign">□</g>　<g type="graphic-sign">□</g><hi rend="small">胞衣不出時吞｜之立下大吉</hi></ab>
+<ab xml:id="c033R06" type="column" n="R06">又方、多服猪肪<hi rend="small">アフラ</hi>、又方、以水煮弓弦、飲之一升</ab>
+<ab xml:id="c033R07" type="column" n="R07">許、<hi rend="small">原註　小品｜方同之</hi></ab>
+<ab xml:id="c033R08" type="column" n="R08">陶景本草注云、吞胡麻油少々　又方、取弓弩弦</ab>
+<ab xml:id="c033L01" type="column" n="L01">縛<hi rend="small">ユヒ</hi>腰、</ab>
+<ab xml:id="c033L02" type="column" n="L02">葛氏方云、月水布燒末、以服少々、</ab>
+<ab xml:id="c033L03" type="column" n="L03">僧深方云、水銀服、如大豆二枚、又方、取夫單衣</ab>
+<ab xml:id="c033L04" type="column" n="L04">若巾覆<hi rend="small">オホヘ</hi>井立出、</ab>
+<ab xml:id="c033L05" type="column" n="L05">小品方云、小麥小豆合煮、汁飲立出、</ab>
+<ab xml:id="c033L06" type="column" n="L06">又方、井中土如梧子大吞之、</ab>
+<ab xml:id="c033L07" type="column" n="L07">又方、男吞小豆七枚、女吞十四枚、<hi rend="small">原註　集驗｜方、同之、</hi></ab>
+<ab xml:id="c033L08" type="column" n="L08">龍門方云、取竈中黃土、末着齊<hi rend="small">ホソ</hi>中、<hi rend="small">原註　廣濟方、三｜指撮水服之、</hi></ab>
+<ab xml:id="c033L09" type="column" n="L09">小兒斷齊方　卌二</ab>
+<pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/33"/>
+<ab xml:id="c034R01" type="column" n="R01">產經云、凡兒斷齊法、以銅刀斷之、或以竹刀斷之</ab>
+<ab xml:id="c034R02" type="column" n="R02">吉、齊當令長六寸、長則傷肌<hi rend="small">ハタ</hi>、短則傷藏、</ab>
+<ab xml:id="c034R03" type="column" n="R03">又古人云、小兒齊結落、若其膚<hi rend="small">ハタ</hi>爛<hi rend="small">タレ</hi>有膿<hi rend="small">ノフ｜ウム</hi>氣者、一日</ab>
+<ab xml:id="c034R04" type="column" n="R04">不令沐浴例也、</ab>
+<ab xml:id="c034R05" type="column" n="R05">又云、胞衣如和布裏兒、放取更斷齊云云、<hi rend="small">簡案、以｜上二條、</hi></ab>
+<ab xml:id="c034R06" type="column" n="R06"><hi rend="small">醫心方不載文義難通、｜所稱、古人、蓋本朝之人、</hi></ab>
+<ab xml:id="c034R07" type="column" n="R07">小兒乳付次第　卌三</ab>
+<ab xml:id="c034R08" type="column" n="R08">產經云、兒初生時、先去<hi rend="small">セル</hi>口中舌上衝血、卽不去、須</ab>
+<ab xml:id="c034R09" type="column" n="R09">臾凝吞入、令兒成腹中百病、<hi rend="small">原注　以綿纏手指｜頭、以拭去之、</hi></ab>
+<ab xml:id="c034L01" type="column" n="L01">次取甘草、如手中指一節許、打研<hi rend="small">簡案醫心｜方作碎</hi>以水</ab>
+<ab xml:id="c034L02" type="column" n="L02">二合、煮取一合與之令吮也、口傳云、以無名指</ab>
+<ab xml:id="c034L03" type="column" n="L03">塗之云云、</ab>
+<ab xml:id="c034L04" type="column" n="L04">次與朱蜜、產經云、三日可與令兒鎭<hi rend="small">シツム</hi>精神魂魄、眞</ab>
+<ab xml:id="c034L05" type="column" n="L05">朱精練研者、如大豆、多以赤蜜一<gap reason="illegible"/><hi rend="small">カヒ</hi>、<hi rend="small">簡案、醫心方｜有殼字、和名</hi></ab>
+<ab xml:id="c034L06" type="column" n="L06"><hi rend="small">類聚抄、引文字集略、蜆音顯、｜亦作<gap reason="illegible"/>、字典引集韻、<gap reason="illegible"/>蜆同、</hi>和之、</ab>
+<ab xml:id="c034L07" type="column" n="L07">次與牛黃、益肝膽除熱、定驚辟<hi rend="small">ヒク</hi>惡氣也、</ab>
+<ab xml:id="c034L08" type="column" n="L08">次與人乳、</ab>
+<ab xml:id="c034L09" type="column" n="L09">治小兒丹瘡方　卌四</ab>
+<pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/34"/>
+<ab xml:id="c035R01" type="column" n="R01">病源論云、風熱毒客<hi rend="small">イリテ</hi>在腠理<hi rend="small">ソウリ｜ハタヘ</hi>、熱毒搏<hi rend="small">ウタレ</hi>於血、蒸<hi rend="small">ムシ</hi>發於</ab>
+<ab xml:id="c035R02" type="column" n="R02">外皮、上、熱而赤如塗<hi rend="small">ヌレル</hi>丹、故謂之丹也、</ab>
+<ab xml:id="c035R03" type="column" n="R03">產經云、夫丹者惡毒之氣、五色無常、赤小豆作屑<hi rend="small">クスキ</hi>、</ab>
+<ab xml:id="c035R04" type="column" n="R04">以甘草湯塗之、<hi rend="small">原注　今案、錄驗方、｜和麻油塗之、</hi></ab>
+<ab xml:id="c035R05" type="column" n="R05">錄驗方云、取甘松根薄之、<hi rend="small">タ</hi>宜服少許汁、</ab>
+<ab xml:id="c035R06" type="column" n="R06">又方、搗愼火草<hi rend="small">イハノクサ</hi>薄之、</ab>
+<ab xml:id="c035R07" type="column" n="R07">千金方云、牛矢塗之、</ab>
+<ab xml:id="c035R08" type="column" n="R08">小品方云、水中苔付之、又方、芒消內湯中、取汁</ab>
+<ab xml:id="c035R09" type="column" n="R09">拭上、</ab>
+<ab xml:id="c035L01" type="column" n="L01">新錄方云、水若油研<hi rend="small">スル</hi>支子人<hi rend="small">ヒネ</hi><hi rend="small">簡案支梔通、太平御｜覽、引本草經、梔子作</hi></ab>
+<ab xml:id="c035L02" type="column" n="L02"><hi rend="small">支子、本草和｜名、作枝子、</hi>採汁洗之、</ab>
+<ab xml:id="c035L03" type="column" n="L03">又方、生藍汁塗之、</ab>
+<ab xml:id="c035L04" type="column" n="L04">范汪方云、以生<hi rend="small">イケル</hi>魚血塗之、<hi rend="small">原注　蘇敬本草｜注　鯉血良、</hi></ab>
+<ab xml:id="c035L05" type="column" n="L05">本草拾遺云、鯽<hi rend="small">フナ</hi>魚鱠、主小兒大人丹毒、</ab>
+<ab xml:id="c035L06" type="column" n="L06">治小兒霍亂方　卌五</ab>
+<ab xml:id="c035L07" type="column" n="L07">病源論云、小兒腸胃嫩弱、因解脫逢風冷乳哺不</ab>
+<ab xml:id="c035L08" type="column" n="L08">消而變吐利也、或乳母觸冒風冷、食生冷物、皆冷</ab>
+<ab xml:id="c035L09" type="column" n="L09">氣流入乳飲之、亦成霍亂、</ab>
+<pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/35"/>
+<ab xml:id="c036R01" type="column" n="R01">錄驗方云、煮厚朴服之、又方、煮梨葉服之、</ab>
+<ab xml:id="c036R02" type="column" n="R02">千金方云、牛涎<hi rend="small">ヨタレ</hi>灌<hi rend="small">ソヽキ</hi>口中、又方、熱牛矢汁含之、</ab>
+<ab xml:id="c036R03" type="column" n="R03">治小兒月食瘡方　卌六</ab>
+<ab xml:id="c036R04" type="column" n="R04">病源論云、耳鼻口間、生創謂之月<hi rend="small">ノ</hi>食創、其瘡隨月</ab>
+<ab xml:id="c036R05" type="column" n="R05">生死、因以爲名、世云、小兒見月、初生以手<hi rend="small">ヲ</hi>指指<hi rend="small">サシ</hi>之、</ab>
+<ab xml:id="c036R06" type="column" n="R06">則令耳下生創、呼爲月食瘡、</ab>
+<ab xml:id="c036R07" type="column" n="R07">千金方云、蘇<hi rend="small">簡案、千金作｜酥、酥蘇古通、</hi>和胡粉塗之、又方、燒</ab>
+<ab xml:id="c036R08" type="column" n="R08">蚯蚓<hi rend="small">ミヽス</hi>矢、和膏付之、</ab>
+<ab xml:id="c036R09" type="column" n="R09">葛氏方云、以五月五日蝦蟇<hi rend="small">ヒキ</hi>屑、和膏付、</ab>
+<ab xml:id="c036L01" type="column" n="L01">產經云、取羅摩<hi rend="small">カヽミ</hi>草<hi rend="small">ツ</hi>汁塗上、又方、剉槐枝、煮取汁</ab>
+<ab xml:id="c036L02" type="column" n="L02">洗之、</ab>
+<ab xml:id="c036L03" type="column" n="L03">龍門方云、猪脂和杏人付之、</ab>
+<ab xml:id="c036L04" type="column" n="L04">徐之才方云、小蘗<hi rend="small">キハタ</hi>皮、擣爲末付之、</ab>
+<ab xml:id="c036L05" type="column" n="L05">治小兒食草芥哽方　卌七</ab>
+<ab xml:id="c036L06" type="column" n="L06">產經云、以好<hi rend="small">ヒキ</hi>蜜少々飲之、</ab>
+<ab xml:id="c036L07" type="column" n="L07">又方、末瞿麥、服方寸七、</ab>
+<ab xml:id="c036L08" type="column" n="L08">又方、猪膏<hi rend="small">アフラ</hi>和雞子吞之、不去復吞兩三過良、</ab>
+<ab xml:id="c036L09" type="column" n="L09">治小兒誤吞針方　卌八</ab>
+<pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/36"/>
+<ab xml:id="c037R01" type="column" n="R01">千金方云、吞慈石棗大立出、<hi rend="small">原注　今案、產經｜末、少々服之、</hi></ab>
+<ab xml:id="c037R02" type="column" n="R02">治小兒食魚骨哽方　卌九</ab>
+<ab xml:id="c037R03" type="column" n="R03">產經云、以大刀鐶<hi rend="small">ツハ</hi>、摩<hi rend="small">ル</hi>喉二七過良、</ab>
+<ab xml:id="c037R04" type="column" n="R04">又方、燒魚骨末、水飲良、</ab>
+<ab xml:id="c037R05" type="column" n="R05">又方、燒鸕鷀<hi rend="small">ウ</hi>羽末水服之卽出、</ab>
+<ab xml:id="c037R06" type="column" n="R06">治小兒飲梅李輩哽方　五十</ab>
+<ab xml:id="c037R07" type="column" n="R07">產經云、以水灌<hi rend="small">イ</hi>兒頭上、承取汁、<hi rend="small">簡案、外臺引｜肘後、作其水、</hi>與飲</ab>
+<ab xml:id="c037R08" type="column" n="R08">之良、<hi rend="small">原注　葛氏｜方、同之、</hi></ab>
+<ab xml:id="c037R09" type="column" n="R09">治落水死方　五十一</ab>
+<ab xml:id="c037L01" type="column" n="L01">應急靈妙藥方云、急解去<hi rend="small">ル</hi>死人衣帶、灸齊中卽治、</ab>
+<ab xml:id="c037L02" type="column" n="L02"><hi rend="small">簡案、拾芥｜抄作活、</hi></ab>
+<ab xml:id="c037L03" type="column" n="L03">治鼠咬方　五十二</ab>
+<ab xml:id="c037L04" type="column" n="L04">同妙藥方云、麝香塗<hi rend="small">ヌ</hi><unclear>帛</unclear>上、繫<hi rend="small">カク</hi>咬<hi rend="small">シワレ</hi>處、</ab>
+<ab xml:id="c037L05" type="column" n="L05">醫略抄終　弟<hi rend="small">元俊｜元方</hi>覆<unclear>校</unclear></ab>
+<pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/37"/>
+<ab xml:id="c038R01" type="column" n="R01">陶貞白序補闕肘後云、方中用鳥獸屎作矢</ab>
+<ab xml:id="c038R02" type="column" n="R02">字、尿作溺字、乾作干字、今斯書不止是耳疹</ab>
+<ab xml:id="c038R03" type="column" n="R03">作疢癱作癰肉、作宍亦作<hi rend="small">タ</hi>之類、尤多、蓋當</ab>
+<ab xml:id="c038R04" type="column" n="R04">時通用文字、間見顏元孫干祿書等、傍訓國</ab>
+<ab xml:id="c038R05" type="column" n="R05">字、亦有與今異者、讀者毋以爲僻謬也、元簡</ab>
+<ab xml:id="c038R06" type="column" n="R06">識、</ab>
+<ab xml:id="c038L01" type="column" n="L01">寬政八年　丙辰　十二月</ab>
+<ab xml:id="c038L02" type="column" n="L02">東都書肆</ab>
+<pb n="039" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/38"/>
+<pb n="040" facs="https://kokusho.nijl.ac.jp/biblio/300054992/canvas/39"/></div></body></text></TEI>
